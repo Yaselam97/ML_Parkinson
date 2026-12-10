@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1
+Logistic Regression,0.897,0.931,0.931,0.931
+KNN,0.897,0.963,0.897,0.929
+SVM (RBF),0.897,0.931,0.931,0.931
+Random Forest,0.923,0.933,0.966,0.949
